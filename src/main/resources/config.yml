@@ -1,0 +1,28 @@
+items:
+  macaroni:
+    material: DRIED_KELP
+    name: "#ff9cc9&lMacarrones"
+    lore:
+      - "#FFC2DEConsume estos macarrones,"
+      - "#FFC2DEy obten #b3fbff&lVelocidad I #FFC2DEpor"
+      - "#FFC2DE15 segundos."
+    custom_model_data: "macaroni"
+  roquefort_cheese:
+    material: DRIED_KELP
+    name: "#52B398&lQueso Roquefort"
+    lore:
+      - "#fff3b8Consume este queso, y obten"
+      - "#db4d6e&lFuerza I #fff3b8por 15 segundos."
+    custom_model_data: "roquefort_cheese"
+  boina:
+    material: POPPED_CHORUS_FRUIT
+    custom_model_data: "boina"
+    attributes:
+      armor:
+        amount: 3.0
+        operation: ADD_NUMBER
+        slot: HEAD
+      armor_toughness:
+        amount: 2.0
+        operation: ADD_NUMBER
+        slot: HEAD

@@ -1,0 +1,226 @@
+table:
+  min-items: 8
+  max-items: 21
+  entries:
+    # Armadura de diamante (ultra raro)
+    - item: boina
+      weight: 1
+      amount:
+        min: 1
+        max: 1
+
+    - item: minecraft:diamond_chestplate
+      weight: 1
+      amount:
+        min: 1
+        max: 1
+
+    - item: minecraft:diamond_leggings
+      weight: 1
+      amount:
+        min: 1
+        max: 1
+
+    - item: minecraft:diamond_boots
+      weight: 1
+      amount:
+        min: 1
+        max: 1
+
+    # Armadura de hierro (raro)
+    - item: minecraft:iron_helmet
+      weight: 1
+      amount:
+        min: 1
+        max: 1
+
+    - item: minecraft:iron_chestplate
+      weight: 1
+      amount:
+        min: 1
+        max: 1
+
+    - item: minecraft:iron_leggings
+      weight: 1
+      amount:
+        min: 1
+        max: 1
+
+    - item: minecraft:iron_boots
+      weight: 1
+      amount:
+        min: 1
+        max: 1
+
+    # Herramientas de diamante (ultra raro)
+    - item: minecraft:diamond_sword
+      weight: 1
+      amount:
+        min: 1
+        max: 1
+
+    - item: minecraft:diamond_pickaxe
+      weight: 1
+      amount:
+        min: 1
+        max: 1
+
+    - item: minecraft:diamond_axe
+      weight: 1
+      amount:
+        min: 1
+        max: 1
+
+    - item: minecraft:diamond_shovel
+      weight: 1
+      amount:
+        min: 1
+        max: 1
+
+    # Herramientas de hierro (poco común)
+    - item: minecraft:iron_sword
+      weight: 5
+      amount:
+        min: 1
+        max: 1
+
+    - item: minecraft:iron_pickaxe
+      weight: 5
+      amount:
+        min: 1
+        max: 1
+
+    - item: minecraft:iron_axe
+      weight: 5
+      amount:
+        min: 1
+        max: 1
+
+    # Recursos valiosos
+    - item: minecraft:diamond
+      weight: 2
+      amount:
+        min: 1
+        max: 5
+
+    - item: minecraft:iron_ingot
+      weight: 5
+      amount:
+        min: 4
+        max: 8
+
+    - item: minecraft:gold_ingot
+      weight: 7
+      amount:
+        min: 3
+        max: 8
+
+    - item: minecraft:enchanted_golden_apple
+      weight: 1
+      amount:
+        min: 1
+        max: 2
+
+    - item: minecraft:golden_apple
+      weight: 2
+      amount:
+        min: 1
+        max: 4
+
+    - item: minecraft:totem_of_undying
+      weight: 1
+      amount:
+        min: 1
+        max: 1
+
+    - item: minecraft:arrow
+      weight: 12
+      amount:
+        min: 16
+        max: 24
+
+    # Comida
+    - item: minecraft:cooked_beef
+      weight: 15
+      amount:
+        min: 8
+        max: 12
+
+    - item: minecraft:bread
+      weight: 18
+      amount:
+        min: 4
+        max: 8
+
+    # ITEMS DE BASURA (muy común)
+    - item: minecraft:string
+      weight: 30
+      amount:
+        min: 1
+        max: 3
+
+    - item: minecraft:feather
+      weight: 28
+      amount:
+        min: 1
+        max: 3
+
+    - item: minecraft:leather
+      weight: 25
+      amount:
+        min: 1
+        max: 1
+
+    - item: minecraft:rotten_flesh
+      weight: 32
+      amount:
+        min: 1
+        max: 4
+
+    - item: minecraft:bone
+      weight: 26
+      amount:
+        min: 1
+        max: 2
+
+    - item: minecraft:stick
+      weight: 35
+      amount:
+        min: 1
+        max: 2
+
+    - item: minecraft:cobblestone
+      weight: 40
+      amount:
+        min: 1
+        max: 1
+
+    - item: minecraft:dirt
+      weight: 38
+      amount:
+        min: 1
+        max: 1
+
+    - item: minecraft:gravel
+      weight: 30
+      amount:
+        min: 1
+        max: 1
+
+    - item: minecraft:wheat_seeds
+      weight: 28
+      amount:
+        min: 1
+        max: 2
+
+    - item: macaroni
+      weight: 5
+      amount:
+        min: 1
+        max: 3
+
+    - item: roquefort_cheese
+      weight: 3
+      amount:
+        min: 1
+        max: 2

@@ -1,0 +1,9 @@
+main: dev.drygo.XAirDrops.XAirDrops
+name: xAirDrops
+version: 0.0.38
+api-version: 1.20
+authors: [Drygo]
+commands:
+  xairdrops:
+    description: "Plugin main command"
+    aliases: [xair]

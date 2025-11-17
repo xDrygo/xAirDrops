@@ -1,0 +1,35 @@
+prefix: "#FF2B2B&lx&f&lAirDrops &8»&r"
+commands:
+  usage: "#FF0000🚫 Invalid xAirDrops sub-command. &7Use &f/xair help &7to get the command list."
+  clear:
+    success: "%prefix% #a0ff72✔ Cleared all AirDrops."
+  drop:
+    success: "%prefix% #a0ff72✔ AirDrop launched. [Loot='%loot%'-X=%x%-Z=%z%]"
+    usage: "%prefix% #FF0000🚫 Incorrect usage. &7Use &f/xair help &7to get the command usages."
+    invalid_loot: "%prefix% #FF0000🚫 Can't find '%loot%' loot"
+    invalid_number: "%prefix% #FF0000🚫 '%value%' is not a valid number."
+    only_players: "%prefix% #FF0000🚫 This command can only used by players if coords are not specified."
+  reload:
+    error: "%prefix% #FF0000🚫 Failed on plugin reload."
+    success: "%prefix% #a0ff72✔ Plugin reloaded successfully."
+  give:
+    usage: "%prefix% #FF0000🚫 Incorrect usage. &7Use &f/xair help &7to get the command usages."
+    invalid_item: "%prefix% #FF0000🚫 Can't find '%item%' loot"
+    only_players: "%prefix% #FF0000🚫 This command can only used by players if target is not specified."
+    not_found: "%prefix% #FF0000🚫 Can't find %target%"
+    success:
+      self: "%prefix% #a0ff72✔ Received %item%"
+      target: "%prefix% #a0ff72✔ Given %item% #a0ff72to %target%."
+      all: "%prefix% #a0ff72✔ Given %item% #a0ff72to all players."
+  help:
+    - ""
+    - "&f&lxᴀɪʀᴅʀᴏᴘꜱ ᴄᴏᴍᴍᴀɴᴅ ᴜꜱᴀɢᴇꜱ:"
+    - ""
+    - "#fff18d/xᴀɪʀ drop <loot> [x] [z]"
+    - "#fff18d/xᴀɪʀ give <item> [target/*]"
+    - "#fff18d/xᴀɪʀ clear"
+    - "#fff18d/xᴀɪʀ reload"
+    - "#fff18d/xᴀɪʀ help"
+    - ""
+error:
+  no_permission: "%prefix% #FF0000🚫 You don't have permission."
